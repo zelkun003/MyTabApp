@@ -6,7 +6,7 @@ export const AppContext = createContext();
 // 2. Provider component that holds the shared state
 export function AppProvider({ children }) {
   const [name, setName] = useState('Guest');
-  const [color, setColor] = useState('#4f46e5');
+  const [color, setColor] = useState('#46e5bb');
   const [isSaving, setIsSaving] = useState(false);
   const [error, setError] = useState('');
 
